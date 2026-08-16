@@ -1,4 +1,4 @@
-This page contains miscellaneous things added by the Relix mod
+This page contains miscellaneous things added by the Relix mod.
 # Potion Effects
 ## Time Dilation
 A nasty effect which slows the player's reaction speed (or perception of time). When under the effect of time dilation:
@@ -11,7 +11,7 @@ A nasty effect which slows the player's reaction speed (or perception of time). 
 ## Suspicious Sand
 In Desert Temples, you will now find up to 7 patches of sand that fill the central chamber and/or the insides of the two towers in front. These patches always contain 1 block of suspicious sand, and 2-3 of those blocks will guarantee a hieroglyph tablet when brushed (assuming there are at least 2-3 patches that spawn in the temple).
 
-Besides this, the default archaeology loot table for Desert Temples and Desert Wells has been updated to include the hieroglyph tablet as one of the possible drops. This means that per desert temple you are usually guaranteed between 2 and 12 tablets.
+Besides this, the default archaeology loot table for Desert Temples and Desert Wells has been updated to include the hieroglyph tablet as one of the possible drops. This means that per desert temple you are usually guaranteed between 2 and 12(!) tablets.
 # Villager Trades
 ## Cartographers
 Cartographers now sell a Desert Explorer Map alongside their other options at trading level 2. The Desert Explorer Map shows the player the way to the nearest Desert Temple.
