@@ -14,7 +14,7 @@ Used in the [Tablet Table](https://github.com/ars3nid3/Relix/wiki/Blocks#tablet-
 A new music disc which plays the music of the Pharaoh boss fight. Obtained after defeating the pharaoh (which destroys the jukebox containing the disc).
 
 ## Pharaoh Headdress
-A new headgear that can be worn by the player, dropped by the Pharaoh on death. It has the same stats as Sacred Gold Armor, minus the potion resistance. You can also right-click on a tamed cat or an ocelot with the headdress, which will make them wear it instead. Removing the headdress from your cat/ocelot can be done by right-clicking it with shears.
+A new headgear that can be worn by the player, dropped by the Pharaoh on death. It has the same stats as Sacred Gold Armor, but without [Potion Resistance](https://github.com/ars3nid3/Relix/wiki/Miscellanous#potion-resistance). You can also right-click on a tamed cat or an ocelot with the headdress, which will make them wear it instead. Removing the headdress from your cat/ocelot can be done by right-clicking it with shears.
 
 Attendants and the Unburied spawn with the Headdress (but do not drop them).
 
@@ -22,7 +22,7 @@ Attendants and the Unburied spawn with the Headdress (but do not drop them).
 A gem dropped by the Pharaoh when killed by a player. It allows the player to craft a sacred gold armor piece in the smithing table.
 
 ## Sacred Gold Armor
-A new armor set, with durability and armor level between iron and diamond. If the player wears one or multiple of the pieces, they are granted potion resistance.
+A new armor set, with durability and armor level between iron and diamond. If the player wears one or multiple of the pieces, they are granted [Potion Resistance](https://github.com/ars3nid3/Relix/wiki/Miscellanous#potion-resistance).
 
 ### Recipe
 This recipe requires the use of the smithing table.
