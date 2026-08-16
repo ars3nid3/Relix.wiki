@@ -22,7 +22,7 @@ Attendants and the Unburied spawn with the Headdress (but do not drop them).
 A gem dropped by the Pharaoh when killed by a player. It allows the player to craft a sacred gold armor piece in the smithing table.
 
 ## Sacred Gold Armor
-A new armor set, with durability and armor level between iron and diamond. If the player wears one of the pieces, they are granted potion resistance. This buff reduces the duration of negative potion effects applied to the player by 75%, and the duration of positive potion effects by 25%.
+A new armor set, with durability and armor level between iron and diamond. If the player wears one or multiple of the pieces, they are granted potion resistance.
 
 ### Recipe
 This recipe requires the use of the smithing table.
@@ -41,7 +41,7 @@ The template required to make sacred gold armor in the smithing table.
 ### Recipe
 You may use the netherite upgrade smithing template, or the dune/eye armor trim smithing template to craft this one.
 
-<img width="377" height="193" alt="image" src="https://github.com/user-attachments/assets/41f9d8e6-2e8e-4d62-a647-145fa2a1485b" />
+<img width="377" height="193" alt="image" src="https://github.com/user-attachments/assets/41f9d8e6-2e8e-4d62-a647-145fa2a1485b" /><br/>
 
 <img width="378" height="193" alt="image" src="https://github.com/user-attachments/assets/e320584b-92e9-4c07-97e7-1adc7a44dcc9" />
 
