@@ -7,14 +7,22 @@ A nasty effect which slows the player's reaction speed (or perception of time). 
 - Item use takes twice as long: this includes a whole variety of item uses, such as drawing your bow, blocking with your shield, and eating food among others.
 
 **NOTE**: There is currently a visual bug with shield blocking during time dilation. The shield blocking animation does not depend on the usage duration, and therefore it looks like blocking does not work while in fact it just takes longer than normal for the shield to actually perform the blocking action.
+## Potion Resistance
+**NOTE**: Not a real potion effect, the player is granted this 'effect' whenever they wear [Sacred Gold Armor](https://github.com/ars3nid3/Relix/wiki/Items#sacred-gold-armor).
+
+Potion Resistance grants the wearer reduced duration of potion effects. More specifically, the wearer receives:
+- A 75% duration reduction on **harmful** potion effects.
+- A 25% duration reduction on **beneficial** potion effects.
+- Immunity to [Time Dilation](https://github.com/ars3nid3/Relix/wiki/Miscellanous#time-dilation)
+
 # World Generation
 ## Suspicious Sand
-In Desert Temples, you will now find up to 7 patches of sand that fill the central chamber and/or the insides of the two towers in front. These patches always contain 1 block of suspicious sand, and 2-3 of those blocks will guarantee a hieroglyph tablet when brushed (assuming there are at least 2-3 patches that spawn in the temple).
+In Desert Temples, you will now find up to 7 patches of sand that fill the central chamber and/or the insides of the two towers in front. These patches always contain 1 block of suspicious sand, and 2-3 of those blocks will guarantee a [Hieroglyph Tablet](https://github.com/ars3nid3/Relix/wiki/Items#hieroglyph-tablet) when brushed (assuming there are at least 2-3 patches that spawn in the temple).
 
-Besides this, the default archaeology loot table for Desert Temples and Desert Wells has been updated to include the hieroglyph tablet as one of the possible drops. This means that per desert temple you are usually guaranteed between 2 and 12(!) tablets.
+Besides this, the default archaeology loot table for Desert Temples and Desert Wells has been updated to include the tablet as one of the possible drops. This means that per desert temple you are usually guaranteed between 2 and 12(!) tablets.
 # Villager Trades
 ## Cartographers
-Cartographers now sell a Desert Explorer Map alongside their other options at trading level 2. The Desert Explorer Map shows the player the way to the nearest Desert Temple.
+Cartographers now sell a [Desert Explorer Map](https://github.com/ars3nid3/Relix/wiki/Items#desert-explorer-map) alongside their other options at trading level 2. This map shows the player the way to the nearest Desert Temple.
 # Commands
 ## Pharaoh Visual
 Usage: `/pharaohvisual <on|off>`
